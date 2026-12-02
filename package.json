@@ -1,1 +1,13 @@
-{"name":"@titan/docs-portal","version":"0.1.0","private":false,"scripts":{"build":"echo build","lint":"echo lint","test":"echo test","package":"echo package"}}
+{
+  "name": "@titan/docs-portal",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "node scripts/check-links.mjs",
+    "test": "node --test",
+    "typecheck": "node --check scripts/build.mjs && node --check scripts/check-links.mjs",
+    "package": "pnpm run build"
+  }
+}
